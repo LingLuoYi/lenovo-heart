@@ -1,0 +1,6 @@
+/linux/
+!/linux/arch
+!/linux/**
+/mu_aloha_platforms
+!/mu_aloha_platforms/Build
+!/mu_aloha_platforms/Platforms
